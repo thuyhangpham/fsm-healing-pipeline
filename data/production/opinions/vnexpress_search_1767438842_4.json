@@ -11,5 +11,15 @@
   "filename": "vnexpress_search_1767438842_4.json",
   "query": "Luật Trí tuệ nhân tạo 2025",
   "saved_at": "2026-01-03T18:14:02.583789",
-  "saved_by": "opinion_search_agent"
+  "saved_by": "opinion_search_agent",
+  "sentiment_label": "Neutral",
+  "confidence_score": 0.34119200706481934,
+  "sentiment_analyzed_at": "2026-01-09T23:02:05.874944",
+  "sentiment_model_version": "vinai/phobert-base-v2",
+  "sentiment_inference_method": "supervised_classification_phobert",
+  "sentiment_all_probabilities": {
+    "Negative": 0.3389558494091034,
+    "Neutral": 0.34119200706481934,
+    "Positive": 0.31985214352607727
+  }
 }

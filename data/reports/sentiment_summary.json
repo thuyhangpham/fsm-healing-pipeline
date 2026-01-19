@@ -1,0 +1,29 @@
+{
+  "generated_at": "2026-01-09T21:42:00.842843",
+  "total_articles_analyzed": 44,
+  "sentiment_distribution": {
+    "counts": {
+      "Neutral": 31,
+      "Positive": 13,
+      "Negative": 0
+    },
+    "percentages": {
+      "Neutral": 70.5,
+      "Positive": 29.5,
+      "Negative": 0.0
+    }
+  },
+  "confidence_statistics": {
+    "average": 0.85,
+    "min": 0.85,
+    "max": 0.85,
+    "total_samples": 44
+  },
+  "processing_statistics": {
+    "total_articles": 44,
+    "processed": 44,
+    "skipped": 0,
+    "errors": 0,
+    "processing_time_seconds": 0.35
+  }
+}

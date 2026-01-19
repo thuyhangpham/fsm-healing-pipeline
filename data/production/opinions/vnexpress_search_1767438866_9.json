@@ -11,5 +11,15 @@
   "filename": "vnexpress_search_1767438866_9.json",
   "query": "Luật Trí tuệ nhân tạo",
   "saved_at": "2026-01-03T18:14:26.028952",
-  "saved_by": "opinion_search_agent"
+  "saved_by": "opinion_search_agent",
+  "sentiment_label": "Negative",
+  "confidence_score": 0.36305493116378784,
+  "sentiment_analyzed_at": "2026-01-09T23:02:06.611899",
+  "sentiment_model_version": "vinai/phobert-base-v2",
+  "sentiment_inference_method": "supervised_classification_phobert",
+  "sentiment_all_probabilities": {
+    "Negative": 0.36305493116378784,
+    "Neutral": 0.305887371301651,
+    "Positive": 0.33105766773223877
+  }
 }

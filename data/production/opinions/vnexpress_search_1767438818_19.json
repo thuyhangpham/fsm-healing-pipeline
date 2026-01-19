@@ -12,5 +12,15 @@
   "filename": "vnexpress_search_1767438818_19.json",
   "query": "Công nghiệp công nghệ số",
   "saved_at": "2026-01-03T18:13:38.992879",
-  "saved_by": "opinion_search_agent"
+  "saved_by": "opinion_search_agent",
+  "sentiment_label": "Positive",
+  "confidence_score": 0.33899298310279846,
+  "sentiment_analyzed_at": "2026-01-09T23:02:04.987521",
+  "sentiment_model_version": "vinai/phobert-base-v2",
+  "sentiment_inference_method": "supervised_classification_phobert",
+  "sentiment_all_probabilities": {
+    "Negative": 0.3381432890892029,
+    "Neutral": 0.32286375761032104,
+    "Positive": 0.33899298310279846
+  }
 }

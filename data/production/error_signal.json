@@ -1,0 +1,12 @@
+{
+  "timestamp": "2026-01-19T09:35:43.021712",
+  "error_type": "Exception",
+  "error_message": "No articles found using dynamic logic 'soup.select('div.chaos-broken-selector-123')'. HTML length: 1255678 chars",
+  "agent_name": "opinion_search_agent",
+  "function_name": "search",
+  "file_path": "D:\\Working\\etl-sentiment\\agents\\opinion_search_agent.py",
+  "selector_used": "soup.select('div.chaos-broken-selector-123')",
+  "soup_logic_file": "data\\production\\soup_logic.txt",
+  "severity": "critical",
+  "traceback": "Traceback (most recent call last):\n  File \"D:\\Working\\etl-sentiment\\agents\\opinion_search_agent.py\", line 911, in search\n    result = await self.search_vnexpress_search_page(keyword, page_num)\n  File \"D:\\Working\\etl-sentiment\\agents\\opinion_search_agent.py\", line 521, in search_vnexpress_search_page\n    raise Exception(error_msg)\nException: No articles found using dynamic logic 'soup.select('div.chaos-broken-selector-123')'. HTML length: 1255678 chars\n"
+}

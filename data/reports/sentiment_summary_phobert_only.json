@@ -1,0 +1,20 @@
+{
+  "generated_at": "2026-01-09T23:02:07.086431",
+  "model_used": "vinai/phobert-base-v2",
+  "inference_method": "supervised_classification_phobert",
+  "no_fallback": true,
+  "total_articles_analyzed": 44,
+  "sentiment_distribution": {
+    "counts": {
+      "Neutral": 6,
+      "Negative": 16,
+      "Positive": 22
+    },
+    "percentages": {
+      "Positive": 50.0,
+      "Neutral": 13.64,
+      "Negative": 36.36
+    }
+  },
+  "processing_time_seconds": 2.9
+}
